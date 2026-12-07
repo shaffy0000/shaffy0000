@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/>
+    </filter>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans  { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Segoe UI', sans-serif; }
+      .live  { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    </style>
+  </defs>
+  <rect width="1280" height="260" fill="#1C1B19"/>
+  <rect width="1280" height="260" filter="url(#grain)"/>
+  <text x="72" y="64" class="sans" font-size="17" letter-spacing="3" fill="#A39E93" font-weight="700">GET IN TOUCH</text>
+  <line x1="72" y1="84" x2="1208" y2="84" stroke="#F3EEE4" stroke-opacity=".25" stroke-width="1"/>
+  <text x="68" y="168" class="serif" font-size="58" font-weight="700" fill="#F3EEE4">Have something in mind? <tspan font-style="italic" font-weight="400" fill="#D9825F">Let's talk.</tspan></text>
+  <text x="72" y="216" class="sans" font-size="20" fill="#A39E93">The email on my profile is the quickest way to reach me.</text>
+  <g transform="translate(1208,210)">
+    <text x="0" y="6" class="sans" font-size="16" fill="#F3EEE4" letter-spacing="1.5" text-anchor="end">OPEN TO PROJECTS</text>
+    <circle class="live" cx="-176" cy="0" r="6" fill="#6FB98A"/>
+  </g>
+</svg>
