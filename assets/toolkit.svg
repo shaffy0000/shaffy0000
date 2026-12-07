@@ -8,8 +8,8 @@
       .serif { font-family: Georgia, 'Times New Roman', serif; }
       .sans  { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Segoe UI', sans-serif; }
       .num   { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; fill: #1C1B19; }
-      .lab   { font-family: Georgia, serif; font-size: 28px; font-weight: 700; fill: #1C1B19; }
-      .it    { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Segoe UI', sans-serif; font-size: 19px; fill: #4A463F; }
+      .lab   { font-family: Georgia, serif; font-size: 34px; font-weight: 700; fill: #1C1B19; }
+      .it    { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Segoe UI', sans-serif; font-size: 25px; fill: #4A463F; }
     </style>
   </defs>
 
@@ -30,36 +30,36 @@
   <!-- row 1 -->
   <g transform="translate(72,140)">
     <text class="num">01</text><text y="42" class="lab">Mobile</text>
-    <text y="84" class="it">Flutter · Dart</text><text y="112" class="it">Riverpod · go_router</text>
+    <text y="90" class="it">Flutter · Dart</text><text y="124" class="it">Riverpod · go_router</text>
   </g>
   <g transform="translate(384,140)">
     <text class="num">02</text><text y="42" class="lab">Web</text>
-    <text y="84" class="it">Next.js · React</text><text y="112" class="it">TypeScript · Tailwind</text>
+    <text y="90" class="it">Next.js · React</text><text y="124" class="it">TypeScript · Tailwind</text>
   </g>
   <g transform="translate(668,140)">
     <text class="num">03</text><text y="42" class="lab">Backend</text>
-    <text y="84" class="it">FastAPI · Flask</text><text y="112" class="it">Node · Express</text>
+    <text y="90" class="it">FastAPI · Flask</text><text y="124" class="it">Node · Express</text>
   </g>
   <g transform="translate(952,140)">
     <text class="num">04</text><text y="42" class="lab">Data</text>
-    <text y="84" class="it">Supabase · PostgreSQL</text><text y="112" class="it">MongoDB · Prisma · Redis</text>
+    <text y="90" class="it">Supabase · PostgreSQL</text><text y="124" class="it">MongoDB · Prisma · Redis</text>
   </g>
 
   <!-- row 2 -->
   <g transform="translate(72,346)">
     <text class="num">05</text><text y="42" class="lab">AI</text>
-    <text y="84" class="it">LLM agents · Claude</text><text y="112" class="it">OpenAI · speech · vision</text>
+    <text y="90" class="it">LLM agents · Claude</text><text y="124" class="it">OpenAI · speech · vision</text>
   </g>
   <g transform="translate(384,346)">
     <text class="num">06</text><text y="42" class="lab">Motion &amp; 3D</text>
-    <text y="84" class="it">Three.js · GLSL</text><text y="112" class="it">GSAP · Lenis</text>
+    <text y="90" class="it">Three.js · GLSL</text><text y="124" class="it">GSAP · Lenis</text>
   </g>
   <g transform="translate(668,346)">
     <text class="num">07</text><text y="42" class="lab">Ops</text>
-    <text y="84" class="it">Docker · AWS · Vercel</text><text y="112" class="it">GitHub Actions</text>
+    <text y="90" class="it">Docker · AWS · Vercel</text><text y="124" class="it">GitHub Actions</text>
   </g>
   <g transform="translate(952,346)">
     <text class="num" fill="#B25C3E" style="fill:#B25C3E">08</text><text y="42" class="lab" font-style="italic" font-weight="400" style="fill:#B25C3E">Languages</text>
-    <text y="84" class="it">English · Urdu</text><text y="112" class="it">Roman Urdu, in the apps too</text>
+    <text y="90" class="it">English · Urdu</text><text y="124" class="it">Roman Urdu</text>
   </g>
 </svg>

@@ -45,6 +45,6 @@ Below is a selection of what I've built. The source code for most of it is priva
 
 &nbsp;
 
-<img src="assets/stack.svg" alt="What I work with — Mobile: Flutter, Dart, Riverpod. Web: Next.js, React, TypeScript, Tailwind. Backend: FastAPI, Flask, Node, Express. Data: Supabase, PostgreSQL, MongoDB, Prisma, Redis. AI: LLM agents, Claude, OpenAI, speech, vision. Motion & 3D: Three.js, GLSL, GSAP. Ops: Docker, AWS, Vercel, GitHub Actions." width="100%"/>
+<img src="assets/toolkit.svg" alt="What I work with — Mobile: Flutter, Dart, Riverpod. Web: Next.js, React, TypeScript, Tailwind. Backend: FastAPI, Flask, Node, Express. Data: Supabase, PostgreSQL, MongoDB, Prisma, Redis. AI: LLM agents, Claude, OpenAI, speech, vision. Motion & 3D: Three.js, GLSL, GSAP. Ops: Docker, AWS, Vercel, GitHub Actions." width="100%"/>
 
-<img src="assets/contact.svg" alt="Have something in mind? Let's talk. The email on my profile is the quickest way to reach me." width="100%"/>
+<img src="assets/talk.svg" alt="Have something in mind? Let's talk. The email on my profile is the quickest way to reach me." width="100%"/>
