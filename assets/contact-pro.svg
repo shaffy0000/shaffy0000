@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240">
+  <defs><style>
+    .s  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .sb { font-family: 'Segoe UI Semibold', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+  </style></defs>
+  <rect x="1" y="1" width="1278" height="238" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="72" y="80" class="sb" font-size="20" letter-spacing="2" fill="#3FB950">WORK WITH ME</text>
+  <text x="70" y="140" class="sb" font-size="44" font-weight="700" fill="#E6EDF3">Have a project in mind? Let's talk.</text>
+  <text x="72" y="186" class="s" font-size="20" fill="#8B949E">Email on my profile  ·  linkedin.com/in/shaffyshafiq  ·  voxleymedia.com</text>
+  <circle cx="1060" cy="132" r="7" fill="#3FB950"/>
+  <text x="1076" y="139" class="sb" font-size="20" fill="#E6EDF3">Available</text>
+</svg>
