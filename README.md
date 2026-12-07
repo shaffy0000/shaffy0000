@@ -41,10 +41,6 @@ Below is a selection of what I've built. The source code for most of it is priva
     <td width="50%"><a href="https://github.com/shaffy0000/personal-portfolio-nextjs"><img src="assets/work/personal-portfolio-nextjs.jpg" alt="Portfolio — My own portfolio, with a small content admin behind it."/></a></td>
     <td width="50%"><a href="https://github.com/shaffy0000/qurbani-khata-expense-ledger"><img src="assets/work/qurbani-khata-expense-ledger.jpg" alt="Qurbani Khata — One shared ledger for Qurbani animals and costs."/></a></td>
   </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/shaffy0000/animated-wedding-invitation"><img src="assets/work/animated-wedding-invitation.jpg" alt="Wedding Invite — An envelope that opens into a card, rendered to video."/></a></td>
-    <td width="50%"></td>
-  </tr>
 </table>
 
 &nbsp;
