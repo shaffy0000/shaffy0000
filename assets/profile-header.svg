@@ -40,19 +40,19 @@
   <ellipse class="o1" cx="980" cy="90" rx="360" ry="220" fill="url(#g1)"/>
   <ellipse class="o2" cx="1120" cy="300" rx="300" ry="180" fill="url(#g2)"/>
 
-  <g class="fade">
+  <g>
     <text x="72" y="96" class="mono" font-size="18" fill="#a78bfa">~/shaffy $ whoami<tspan class="blink" fill="#a78bfa">▌</tspan></text>
   </g>
-  <g class="fade2">
+  <g>
     <text x="70" y="170" font-size="64" font-weight="700" fill="url(#txt)">Shaffy Shafiq</text>
   </g>
-  <g class="fade3">
+  <g>
     <text x="72" y="214" font-size="24" fill="#cbd5e1">AI Automation &amp; Full-Stack Engineer · Founder of Voxley Media</text>
     <text x="72" y="258" class="mono" font-size="16" fill="#64748b">Flutter · Next.js · React · Three.js · FastAPI · Supabase · LLM agents</text>
   </g>
 
   <!-- decorative code card -->
-  <g transform="translate(860,70)"><g class="fade3">
+  <svg x="860" y="70" width="340" height="180" overflow="visible">
     <rect width="340" height="180" rx="14" fill="#0b1020" fill-opacity="0.75" stroke="#ffffff" stroke-opacity="0.08"/>
     <circle cx="22" cy="22" r="5" fill="#f87171"/><circle cx="40" cy="22" r="5" fill="#fbbf24"/><circle cx="58" cy="22" r="5" fill="#34d399"/>
     <text x="22" y="62" class="mono" font-size="14" fill="#c084fc">const<tspan fill="#e2e8f0"> shaffy = {</tspan></text>
@@ -60,5 +60,5 @@
     <text x="40" y="112" class="mono" font-size="14" fill="#93c5fd">ships<tspan fill="#e2e8f0">: </tspan><tspan fill="#fbbf24">17</tspan><tspan fill="#e2e8f0">,</tspan></text>
     <text x="40" y="136" class="mono" font-size="14" fill="#93c5fd">based<tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Pakistan 🇵🇰"</tspan></text>
     <text x="22" y="160" class="mono" font-size="14" fill="#e2e8f0">};</text>
-  </g></g>
+  </svg>
 </svg>
